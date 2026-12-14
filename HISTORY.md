@@ -4,6 +4,9 @@ The whole history of this project, newest first, written for someone who has nev
 
 ## December 2026
 
+**2d-vectors #24: library updates retry their merge instead of getting stuck** · [PR #24](https://github.com/travis-horton/2d-vectors/pull/24) · merged 26.1214.1000 · v1.0.12
+- Behind the scenes: the automatic Dependabot merge now retries when another update lands first, so a near-simultaneous pair no longer leaves one waiting by hand.
+
 **2d-vectors #23: Bump cross-spawn from 7.0.6 to 7.1.2** · [PR #23](https://github.com/travis-horton/2d-vectors/pull/23) · merged 26.1205.1206 · v1.0.11
 - Behind the scenes: an automatic dependency update — "Bump cross-spawn from 7.0.6 to 7.1.2".
 
